@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand:            oklch(55% 0.22 260);
+  --color-brand-foreground: oklch(98% 0.01 260);
+  --color-surface:          oklch(98% 0.005 260);
+  --color-muted:            oklch(94% 0.01 260);
+
+  --font-sans: "Geist", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+
+  --radius-card: 0.75rem;
+  --radius-btn:  0.5rem;
+}
